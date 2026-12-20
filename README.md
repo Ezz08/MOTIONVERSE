@@ -10,7 +10,7 @@ MOTIONVERSE focuses on creating an immersive visual journey through carefully de
 
 ## 📸 Preview
 
-![MOTIONVERSE Preview](Screenshot%202026-12-21%20000851.png)
+![MOTIONVERSE Preview](img/Screenshot%202026-12-21%20000851.png)
 
 ## ✨ Features
 
